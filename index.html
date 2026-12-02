@@ -5,18 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hesap Paneli — Kurulum</title>
 <style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f6f8fb; color: #111827;
-         font: 15px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 560px; padding: 32px; }
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0f0f11; color: #fafafa;
+         font: 15px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 560px; padding: 32px; background: #18181b; border: 1px solid #2e2e33; border-radius: 16px;
+         box-shadow: 0 24px 64px rgba(0,0,0,.55); }
   .head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
-  h1 { font-size: 22px; margin: 0; }
-  .v { color: #6b7280; font-size: 13px; white-space: nowrap; }
-  .bm { display: inline-block; padding: 12px 20px; border-radius: 10px; background: #1877f2; color: #fff;
-        font-weight: 600; text-decoration: none; cursor: grab; }
-  ol { padding-left: 20px; color: #374151; }
-  main { background: #fff; border: 1px solid #e8ecf2; border-radius: 16px; box-shadow: 0 10px 30px rgba(15,23,42,.06); }
+  h1 { font-size: 22px; margin: 0; letter-spacing: -.2px; }
+  .v { color: #a1a1aa; font-size: 13px; white-space: nowrap; }
+  .bm { display: inline-block; padding: 12px 20px; border-radius: 10px; background: #2563eb; color: #fff;
+        font-weight: 600; text-decoration: none; cursor: grab; box-shadow: 0 4px 14px rgba(37,99,235,.35); }
+  .bm:hover { background: #1d4ed8; }
   .tg { display: inline-block; padding: 8px 16px; border-radius: 999px; background: #229ed9; color: #fff; font-weight: 600; text-decoration: none; }
-  code { background: #eef2f7; padding: 1px 6px; border-radius: 5px; }
+  .tg:hover { background: #1c8cc2; }
+  ol { padding-left: 20px; color: #e4e4e7; }
+  li { margin: 4px 0; }
+  a.link { color: #60a5fa; }
+  code { background: #27272a; color: #fafafa; padding: 1px 6px; border-radius: 5px; }
 </style>
 </head>
 <body>
@@ -27,7 +32,7 @@
   <ol>
     <li>Yer imleri çubuğunu açın (<code>⌘ ⇧ B</code>).</li>
     <li>Yukarıdaki mavi düğmeyi yer imleri çubuğuna sürükleyin. Eski sürüm varsa önce silin.</li>
-    <li><a href="https://adsmanager.facebook.com/adsmanager/manage/campaigns" style="color:#1877f2">Ads Manager</a>'ı açın ve yer imine tıklayın.</li>
+    <li><a href="https://adsmanager.facebook.com/adsmanager/manage/campaigns" class="link">Ads Manager</a>'ı açın ve yer imine tıklayın.</li>
     <li>Kapatmak için tekrar tıklayın ya da <code>Esc</code>'ye basın.</li>
   </ol>
 </main>
